@@ -1,4 +1,3 @@
-// Importar Express, Mongoose y dotenv
 const express = require('express')
 const mongoose = require('mongoose')
 require('dotenv').config()
